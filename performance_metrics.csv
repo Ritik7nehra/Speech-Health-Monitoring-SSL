@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Wav2Vec2.0,0.942,0.935,0.928,0.931
+HuBERT,0.936,0.93,0.921,0.925
+CNN-Baseline,0.882,0.871,0.863,0.867
