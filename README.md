@@ -1,7 +1,7 @@
 # Speech-Health-Monitoring-SSL
 A self-supervised speech-based health monitoring system that leverages Wav2Vec 2.0 and HuBERT models to analyze voice patterns for early detection of health conditions.
 
-# Self-Supervised Speech-Based Health Monitoring System
+# Self Supervised Speech-Based Health Monitoring System
 
 This project uses **Self-Supervised Learning (SSL)** models like **Wav2Vec 2.0** and **HuBERT** to detect potential health conditions from speech data. It provides a **non-invasive**, **real-time**, and **accessible** approach to health monitoring.
 
